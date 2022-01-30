@@ -44,7 +44,7 @@
 ## **DESIGNS**
 DESIGN 1
 
-![DESIGN 1](https://user-images.githubusercontent.com/97151923/151692977-15652415-18d8-4cf2-a8d0-371d765d1c3d.png)
+![DESIGN 1](https://user-images.githubusercontent.com/97151923/151693017-41e27007-925b-4d2f-8a16-f2d1a6bce6fd.png)
  
  
 DESIGN 2

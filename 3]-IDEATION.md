@@ -42,11 +42,11 @@
 | INDICATION OF END PROCESS | LED ![image](https://user-images.githubusercontent.com/97151923/149927221-8b58606e-aca8-40ad-b390-4334c4589f0d.png) | Buzzer ![image](https://user-images.githubusercontent.com/97151923/149938463-d1c87606-d055-466c-904d-62b89877dd28.png) | process indicator ![image](https://user-images.githubusercontent.com/97151923/149927363-2ef065d1-04cc-4ce8-a283-db5fbdf1ed75.png)|
 
 ## **DESIGNS**
-
-|:----:|:-------:|
-|DESIGN 1|![DESIGN 1](https://user-images.githubusercontent.com/97151923/151693017-41e27007-925b-4d2f-8a16-f2d1a6bce6fd.png)|
-|DESIGN 2|![design 2](https://user-images.githubusercontent.com/97151923/151695319-4b835342-438d-4f33-944e-580ed50c2c41.jpeg)|
-| DESIGN 3|![design 3](https://user-images.githubusercontent.com/97151923/151695323-b54651b2-450f-4495-9609-733cce84392a.jpeg)|
-| DESIGN 4||
+|  SL.NO |        DESIGN        | 
+|:------:|:----------------------------------------------------------------------------------------------------------------:|
+| 1|![DESIGN 1](https://user-images.githubusercontent.com/97151923/151693017-41e27007-925b-4d2f-8a16-f2d1a6bce6fd.png)|
+| 2 |![design 2](https://user-images.githubusercontent.com/97151923/151695319-4b835342-438d-4f33-944e-580ed50c2c41.jpeg)|
+| 3 |![design 3](https://user-images.githubusercontent.com/97151923/151695323-b54651b2-450f-4495-9609-733cce84392a.jpeg)|
+| 4 |![design 4](https://user-images.githubusercontent.com/97151923/151695334-b4de228c-0070-4c23-928c-018070958219.jpeg)|
 
 

@@ -42,11 +42,11 @@
 | INDICATION OF END PROCESS | LED ![image](https://user-images.githubusercontent.com/97151923/149927221-8b58606e-aca8-40ad-b390-4334c4589f0d.png) | Buzzer ![image](https://user-images.githubusercontent.com/97151923/149938463-d1c87606-d055-466c-904d-62b89877dd28.png) | process indicator ![image](https://user-images.githubusercontent.com/97151923/149927363-2ef065d1-04cc-4ce8-a283-db5fbdf1ed75.png)|
 
 ## **DESIGNS**
-| SL.NO|  DESIGN |
+
 |:----:|:-------:|
 |DESIGN 1|![DESIGN 1](https://user-images.githubusercontent.com/97151923/151693017-41e27007-925b-4d2f-8a16-f2d1a6bce6fd.png)|
 |DESIGN 2||
-| DESIGN 3|![DESIGN 2](https://user-images.githubusercontent.com/97151923/151692808-5ef5cb10-5aa4-40c8-b6b8-5b1bfde15482.png)|
-
+| DESIGN 3||
+| DESIGN 4||
 
 

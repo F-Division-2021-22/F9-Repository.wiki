@@ -42,6 +42,8 @@
 | INDICATION OF END PROCESS | LED ![image](https://user-images.githubusercontent.com/97151923/149927221-8b58606e-aca8-40ad-b390-4334c4589f0d.png) | Buzzer ![image](https://user-images.githubusercontent.com/97151923/149938463-d1c87606-d055-466c-904d-62b89877dd28.png) | process indicator ![image](https://user-images.githubusercontent.com/97151923/149927363-2ef065d1-04cc-4ce8-a283-db5fbdf1ed75.png)|
 
 ## **DESIGNS**
+DESIGN 1
 
 ![WhatsApp Image 2022-01-18 at 6 28 28 PM](https://user-images.githubusercontent.com/97151923/149942124-989dab58-6fa8-44fa-beea-47689d76d6dc.jpeg)
-
+ 
+DESIGN 2

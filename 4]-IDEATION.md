@@ -44,7 +44,8 @@
 ## **DESIGNS**
 DESIGN 1
 
-![WhatsApp Image 2022-01-18 at 6 28 28 PM](https://user-images.githubusercontent.com/97151923/149942124-989dab58-6fa8-44fa-beea-47689d76d6dc.jpeg)
+![DESIGN 1](https://user-images.githubusercontent.com/97151923/151692977-15652415-18d8-4cf2-a8d0-371d765d1c3d.png)
+ 
  
 DESIGN 2
 

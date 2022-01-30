@@ -46,7 +46,7 @@
 |:----:|:-------:|
 |DESIGN 1|![DESIGN 1](https://user-images.githubusercontent.com/97151923/151693017-41e27007-925b-4d2f-8a16-f2d1a6bce6fd.png)|
 |DESIGN 2|![design 2](https://user-images.githubusercontent.com/97151923/151695319-4b835342-438d-4f33-944e-580ed50c2c41.jpeg)|
-| DESIGN 3||
+| DESIGN 3|![design 3](https://user-images.githubusercontent.com/97151923/151695323-b54651b2-450f-4495-9609-733cce84392a.jpeg)|
 | DESIGN 4||
 
 

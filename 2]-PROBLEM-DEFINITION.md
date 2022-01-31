@@ -16,6 +16,7 @@ In order to create a working model ,it is very important to understand the needs
  | 7 | machine should be automatic or semi automatic | semi automatic | objective |
  | 8 | machine should be portable or fixed | portable | objective |
  | 9 | Machine should use pen to draw patterns  | yes | objective |
+ | 10 |the bot should work according to the input given | yes | function |
      
    ## 1.  CONSTRAINTS
      
@@ -59,12 +60,13 @@ and most important machine should be handy in nature .
    ### 3.1
    | S.NO | QUESTIONS | ANSWERS | CATEGORY |
    |:----:|:---------:|:-------:|:--------:|
-   | 1 | sense of drawing random pattern | yes | function |
-   | 2 | should the machine indicate the end process | yes | function | 
+   | 1 | should draw random pattern | yes | function |
+   | 2 |the bot should work according to the input given | yes | function |
+   | 3 | should the machine indicate the end process | yes | function | 
 
 ### 3.2 PROBLEM DEFINATION VERSION 3
 
-Machine must be able to draw random patterns . After pattern is drawn it should send the signal to the user . 
+Machine must be able to draw random patterns and bot should works as the input given . After pattern is drawn it should send the signal to the user . 
           
 
 ###  4.  PROBLEM DEINITION FINAL VERSION 
@@ -74,7 +76,7 @@ The size of the machine should be 1ft * 1ft * 1ft . The weight of machine should
          Machine should ink to draw the patterns .
     Machine should be semi automatic , portable 
 and most important machine should be handy in nature . 
- Machine must be able to draw random patterns . After pattern is drawn it should send the signal to the user . 
+ Machine must be able to draw random patterns and bot should works as the input given . . After pattern is drawn it should send the signal to the user . 
             
 
   

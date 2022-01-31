@@ -15,7 +15,8 @@
 | 2   | indication of end process |
 
  ###  BLACK BOX
-![BLACK BOX](https://user-images.githubusercontent.com/97151923/149919294-ff724b62-77ca-4ac3-a3c4-5a654b1a0e13.png)
+![BLACK BOX 2](https://user-images.githubusercontent.com/97151923/151838146-82df68ba-d710-4d30-97a4-7f91e34c7312.png)
+
 
  ###  **FUNCTION DECOMPOSITION**
 

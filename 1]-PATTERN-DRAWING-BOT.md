@@ -9,6 +9,4 @@
  
 
 ## **2.   NEED STATEMENT :**
-  To reduce the time and efforts during occasions ,events. there is a need for the bot that can  design  
-  beautiful Rangoli pattern  for  decorative purpose. 
-
+ In an art and craft supply company , there is a need  for machine which can draw multiple drawings or pattern and saves time and human efforts .

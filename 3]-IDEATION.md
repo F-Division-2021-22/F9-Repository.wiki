@@ -5,9 +5,8 @@
   ###  INPUT 
  | S.NO | INPUT |
  |:----:|:-----:|
- | 1    | Rangoli colors |
-| 2 | Pattern  | 
-| 3 | Power supply |
+| 1 | Pattern  | 
+| 2 | Power supply |
 
  ### OUTPUT 
 | S.NO | OUTPUT |
@@ -20,16 +19,23 @@
 
  ###  **FUNCTION DECOMPOSITION**
 
-  | S.NO |  SUB FUNCTIONS |
-  |:----:|:--------------:|
-  | 1 | sense of start and end point |
-  | 2 | knowing the size of pattern to be drawn | 
-  | 3 | color to be used |
-  | 4 | quantity of rangoli to be used |
-  | 5 | able to drawn random pattern | 
-  | 6 | accurate and precise pattern to be drawn | 
-  | 7 | indication of end point |
-
+  | S.NO |   FUNCTIONS | SUB FUNCTIONS |
+  |:----:|:-----------:|:-------------:|
+  | 1 | read the input | switch on the bot |
+  |||request for the input|
+ |||read input|
+  |||confirm the input |
+| 2 | hold the pen | hold the pen |
+||| make adjustment according to the size of pen |
+| 3 |hold the paper | sense the paper |
+||| hold the paper |
+||| make adjustment |
+| 4 | drawing the pattern | analysis the input |
+||| movement accordingly |
+||| stop when instructed and resume |
+| 5 | indication of end process | stop after the completion |
+||| indication of cmpletion |
+||| switch off the bot |
   ### **FUNCTION TREE**
 ![FUNCTION TREE](https://user-images.githubusercontent.com/97151923/149661280-a57fc2fb-2f7d-45b7-81fc-700e9a54d459.png)
   ### **MORPHOLOGY CHART**

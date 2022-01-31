@@ -38,7 +38,8 @@
 ||| indication of cmpletion |
 ||| switch off the bot |
   ### **FUNCTION TREE**
-![FUNCTION TREE](https://user-images.githubusercontent.com/97151923/149661280-a57fc2fb-2f7d-45b7-81fc-700e9a54d459.png)
+![FUNCTION TREE 2](https://user-images.githubusercontent.com/97151923/151842914-c86df6c8-4a8d-4ae2-ae33-6fb439999059.png)
+
   ### **MORPHOLOGY CHART**
 | FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 |
 |:---------:|:-------:|:-------:|:-------:|:-------:|

@@ -26,18 +26,18 @@
 
 ## **PUGH CHART**
 
-| OBJECT | WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
-|:------:|:---------:|:--------:|:--------:|:--------:|:--------:|
-| Safety | 9 | + | ++ | Datum | + |
-| Cost | 2 | - | ++ | Datum | - |
-| Easy To Use | 3 | + | - | Datum | - |
-| Maintenance | 5 | - | + | Datum | -- |
-| Installation | 1 | + | + | Datum | + |
-| Space | 6 | ++ | + | Datum | + |
-| Aesthetic | 4 | + | ++ | Datum | +|
-| +Score |  | 29 | 42 |  | 20 |
-| -Score |  | 7 | 3 |  | 15 |
-| score |  | 22 | 39 | 0 | 5 |
+| OBJECT | WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5 |
+|:------:|:---------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+| Safety | 9 | + | ++ | Datum | + | + |
+| Cost | 2 | - | ++ | Datum | - | -- |
+| Easy To Use | 3 | + | - | Datum | - | + |
+| Maintenance | 5 | - | + | Datum | -- | - |
+| Installation | 1 | + | + | Datum | + | + |
+| Space | 6 | ++ | + | Datum | + | + |
+| Aesthetic | 4 | + | ++ | Datum | ++ |
+| +Score |  | 29 | 42 |  | 20 | 27 |
+| -Score |  | 7 | 3 |  | 15 | 9 |
+| score |  | 22 | 39 | 0 | 5 | 9 | 18 |
 
 
 

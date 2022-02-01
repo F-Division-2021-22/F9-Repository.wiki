@@ -28,13 +28,13 @@
 
 | OBJECT | WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
 |:------:|:---------:|:--------:|:--------:|:--------:|:--------:|
-| Safety | 9 | + | ++ |  | + |
-| Cost | 2 | - | ++ |  | - |
-| Easy To Use | 3 | + | - |  | - |
-| Maintance | 5 | - | + |  | -- |
-| Installation | 1 | + | + |  | + |
-| Space | 6 | ++ | + |  | + |
-| Aerthetic | 4 | + | ++ |  | +|
+| Safety | 9 | + | ++ | Datum | + |
+| Cost | 2 | - | ++ | Datum | - |
+| Easy To Use | 3 | + | - | Datum | - |
+| Maintance | 5 | - | + | Datum | -- |
+| Installation | 1 | + | + | Datum | + |
+| Space | 6 | ++ | + | Datum | + |
+| Aerthetic | 4 | + | ++ | Datum | +|
 | +Score |  | 29 | 42 |  | 20 |
 | -Score |  | 7 | 3 |  | 15 |
 | score |  | 22 | 39 | 0 | 5 |

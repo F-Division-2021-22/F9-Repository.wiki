@@ -12,7 +12,7 @@
 | 6] | SPACE |
 | 7] | AESTHETICS |
 
-### **Weightage  signed for objectives**
+### **WEIGHTAGE FOR PRIORITIZED OBJECTIVES**
 
 | SL.NO | OBJECTIVE | WEIGHTAGE |
 |:-----:|:----------:|:--------:|
@@ -26,3 +26,11 @@
 
 ## **PUGH CHART**
 
+
+
+### **SELECTED DESIGN**
+
+
+
+### **JUSTIFICATION FOR SELECTED DESIGN**
+|

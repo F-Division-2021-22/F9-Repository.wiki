@@ -31,10 +31,10 @@
 | Safety | 9 | + | ++ | Datum | + |
 | Cost | 2 | - | ++ | Datum | - |
 | Easy To Use | 3 | + | - | Datum | - |
-| Maintance | 5 | - | + | Datum | -- |
+| Maintenance | 5 | - | + | Datum | -- |
 | Installation | 1 | + | + | Datum | + |
 | Space | 6 | ++ | + | Datum | + |
-| Aerthetic | 4 | + | ++ | Datum | +|
+| Aesthetic | 4 | + | ++ | Datum | +|
 | +Score |  | 29 | 42 |  | 20 |
 | -Score |  | 7 | 3 |  | 15 |
 | score |  | 22 | 39 | 0 | 5 |
@@ -46,4 +46,14 @@
 
 
 ### **JUSTIFICATION FOR SELECTED DESIGN**
-|
+
+|SL.NO | OBJECTIVES |  SCORE GIVEN | JUSTIFICATION | 
+|:----:|:----------:|:------------:|:-------------:|
+| 1 |  safety| 18 | it handed and safe to use |
+| 2 |  cost | 4 | components won't cost much |
+| 3 |  easy to use | -3 | machine is semiautomatic  , we have to  place or change the position of holder manually |
+| 4 |  maintenance | 5 | doesn't require maintenance |
+| 5 |  installation | 1 | machine is portable | 
+| 6 |  space | 6 | size of machine is according to the clients need |
+| 7 |  aesthetic | 4 | it is |
+

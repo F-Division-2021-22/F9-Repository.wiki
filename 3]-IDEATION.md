@@ -53,7 +53,7 @@
 |  SL.NO |        DESIGN        | 
 |:------:|:----------------------------------------------------------------------------------------------------------------:|
 | 1|![DESIGN 1](https://user-images.githubusercontent.com/97151923/151693017-41e27007-925b-4d2f-8a16-f2d1a6bce6fd.png)|
-| 2 |![design 2](https://user-images.githubusercontent.com/97151923/151695319-4b835342-438d-4f33-944e-580ed50c2c41.jpeg)|
+| 2 |![de](https://user-images.githubusercontent.com/97151923/152002582-0f39dc6a-143c-44a3-beff-d7ba32ff1979.png)|
 | 3 |![design 3](https://user-images.githubusercontent.com/97151923/151695323-b54651b2-450f-4495-9609-733cce84392a.jpeg)|
 | 4 |![design 4](https://user-images.githubusercontent.com/97151923/151695334-b4de228c-0070-4c23-928c-018070958219.jpeg)|
 

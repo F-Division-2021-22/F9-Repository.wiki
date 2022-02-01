@@ -24,3 +24,5 @@
 | 6] | Space | 6 |
 | 7] | Aesthetic | 4 |
 
+## **PUGH CHART**
+

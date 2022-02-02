@@ -10,7 +10,7 @@ In order to create a working model ,it is very important to understand the needs
  | 1 | size of machine | 1ft * 1ft * 1ft | constraint |
  | 2 | sense of drawing random pattern | yes | function | 
  | 3 | easy to use | yes | objective | 
- | 4 | cost of machine | Rs 4000/- | constraint |
+ | 4 | cost of machine | <Rs2500/- | constraint |
  | 5 | should the machine indicate the end process | yes | function | 
  | 6 | how many pattern it should be able to draw | 3-4 | constraint |
  | 7 | machine should be automatic or semi automatic | semi automatic | objective |

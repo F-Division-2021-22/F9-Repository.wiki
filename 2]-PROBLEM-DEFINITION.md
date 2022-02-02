@@ -7,7 +7,7 @@ In order to create a working model ,it is very important to understand the needs
 ## PROBLEM DEFINITION OF PATTERN DRAWING BOT :
 | S.NO | QUESTIONS | ANSWERS | CATEGORY |
  |:----:|:---------:|:-------:|:--------:|
- | 1 | size of machine | 1ft * 1ft * 1ft | constraint |
+ | 1 | size of machine | 2ft * 3ft  | constraint |
  | 2 | sense of drawing random pattern | yes | function | 
  | 3 | easy to use | yes | objective | 
  | 4 | cost of machine | <Rs2500/- | constraint |

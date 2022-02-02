@@ -9,4 +9,4 @@
  
 
 ## **2.   NEED STATEMENT :**
- In an art and craft supply company , there is a need  for machine which can draw multiple drawings or pattern and saves time and human efforts .
+ In an art and craft supply shop , there is a need  for machine which can draw multiple drawings or pattern and saves time and human efforts .

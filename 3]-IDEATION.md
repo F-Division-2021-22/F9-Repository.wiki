@@ -35,7 +35,7 @@
 ||| movement accordingly |
 ||| stop when instructed and resume |
 | 5 | indication of end process | stop after the completion |
-||| indication of cmpletion |
+||| indication of completion |
 ||| switch off the bot |
   ### **FUNCTION TREE**
 ![FUNCTION TREE 2](https://user-images.githubusercontent.com/97151923/151842914-c86df6c8-4a8d-4ae2-ae33-6fb439999059.png)

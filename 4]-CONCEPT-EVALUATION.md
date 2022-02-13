@@ -26,7 +26,7 @@
 
 ## **PUGH CHART**
 
-| OBJECT | WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5 |
+| OBJECTIVE | WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5 |
 |:------:|:---------:|:--------:|:--------:|:--------:|:--------:|:--------:|
 | Safety | 2 | + | ++ | Datum | + | + |
 | Cost | 6 | - | ++ | Datum | - | -- |

@@ -16,13 +16,13 @@
 
 | SL.NO | OBJECTIVE | WEIGHTAGE |
 |:-----:|:----------:|:--------:|
-| 1] |  Safety |  9 |
-| 2] |  Cost | 2 |
-| 3] |  Easy to use  | 3 |
+| 1] |  Safety |  2 |
+| 2] |  Cost | 6 |
+| 3] |  Easy to use  | 7 |
 | 4] | Maintenance | 5 |
-| 5] | Installation | 1 |
-| 6] | Space | 6 |
-| 7] | Aesthetic | 4 |
+| 5] | Installation | 4 |
+| 6] | Space | 3 |
+| 7] | Aesthetic | 5 |
 
 ## **PUGH CHART**
 

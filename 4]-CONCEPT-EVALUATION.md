@@ -51,12 +51,12 @@ https://youtu.be/xp7MkqE4xIw?t=197
 
 |SL.NO | OBJECTIVES |  SCORE GIVEN | JUSTIFICATION | 
 |:----:|:----------:|:------------:|:-------------:|
-| 1 |  safety| 18 | it is a fully controlled bot and safe to use |
-| 2 |  cost | 4 | components won't cost much |
-| 3 |  easy to use | -3 | machine is semiautomatic  , we have to  place or change the position of holder manually |
-| 4 |  maintenance | 5 | need less maintenance |
-| 5 |  installation | 1 | machine is portable | 
-| 6 |  space | 6 | size of machine is according to the clients need |
-| 7 |  aesthetic | 4 | quite good looking {can be made more aesthetic by adding coloured LEDS}
+| 1 |  safety| 4 | it is a fully controlled bot and safe to use |
+| 2 |  cost | 12 | components won't cost much |
+| 3 |  easy to use | -7 | machine is semiautomatic  , we have to  place or change the position of holder manually |
+| 4 |  maintenance | 2 | need less maintenance |
+| 5 |  installation | 4 | machine is portable | 
+| 6 |  space | 3 | size of machine is according to the clients need |
+| 7 |  aesthetic | 10 | quite good looking {can be made more aesthetic by adding coloured LEDS}
                      
 

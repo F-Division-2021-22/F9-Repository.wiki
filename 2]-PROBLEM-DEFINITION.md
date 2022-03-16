@@ -7,7 +7,7 @@ In order to create a working model ,it is very important to understand the needs
 ## PROBLEM DEFINITION OF PATTERN DRAWING BOT :
 | S.NO | QUESTIONS | ANSWERS | CATEGORY |
  |:----:|:---------:|:-------:|:--------:|
- | 1 | size of machine | 2ft * 3ft  | constraint |
+ | 1 | size of machine | 14in * 12in | constraint |
  | 2 | sense of drawing specific  pattern | yes | function | 
  | 3 | easy to use | yes | objective | 
  | 4 | cost of machine | <Rs2500/- | constraint |
@@ -23,7 +23,7 @@ In order to create a working model ,it is very important to understand the needs
  ###  1.1 
    | S.NO | QUESTIONS       | ANSWERS | CATEGORY | 
    |:----:|:---------------:|:-------:|:--------:|
-   | 1    | Size of machine | 2ft * 3ft | constraint |
+   | 1    | Size of machine | 14in * 12in | constraint |
    | 2 | cost of machine | Rs <2500/-  | constraint |
  | 3 | how many pattern it should be able to draw | 3-4 | constraint |
  | 4 | size of pattern | 6 in * 6 in |  constraint |
@@ -31,7 +31,7 @@ In order to create a working model ,it is very important to understand the needs
  
  ###    1.2 PROBLEM DEFINITION VERSION 1 
 
- The size of the machine should be 2ft * 3ft . The weight of machine should be around 4-5 kg .   
+ The size of the machine should be 14in * 12in. The weight of machine should be around 4-5 kg .   
      Machine should be able to draw 3-4 patterns of 6in*6in . The machine cost should not exceed 2500/-. 
         
 
@@ -71,7 +71,7 @@ Machine must be able to draw specific patterns and bot should works as the speci
 
 ###  4.  PROBLEM DEINITION FINAL VERSION 
 
-The size of the machine should be 2ft * 3ft  . The weight of machine should be around 4-5kg  approx  .  
+The size of the machine should be 14in * 12in. The weight of machine should be around 4-5kg  approx  .  
      Machine should be able to draw 3-4 patterns of 6in*6in  . The machine cost should not exceed <2500/-. 
          Machine should ink to draw the patterns .
     Machine should be semi automatic , portable 

@@ -11,3 +11,6 @@
 | 4 |Led |     green  |  1  |  10/- | 10/- |       
 | 5 |Acrylic Sheet |     |22in*22in   | 640/-   | 1280/- |   
 | 6 |Bolt and Nuts |      6mm  | 4   |  10/-  | 40/- |  
+ 
+
+[PROJECT MODEL.zip](https://github.com/F-Division-2021-22/F9-Repository/files/8377855/PROJECT.MODEL.zip)

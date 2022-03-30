@@ -14,7 +14,8 @@
 | 4 |Led |     green  |  1  |  10/- | 10/- |       
 | 5 |Acrylic Sheet |     |22in*22in   | 640/-   | 1280/- |   
 | 6 |Bolt and Nuts |      6mm  | 4   |  10/-  | 40/- |  
-
+| 7 | Bluetooth |  | 1 | 400/- | 400/-|
+| 8 | Relay | | 1 | 200/- | 200/- |
 # CARD SHEET MODEL 
 ![WhatsApp Image 2022-03-30 at 12 41 28 PM](https://user-images.githubusercontent.com/97151923/160773396-6d5ae5ee-500d-4221-9983-45fadf3752b9.jpeg)
 # 3D MODEL 

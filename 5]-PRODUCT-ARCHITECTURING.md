@@ -1,5 +1,5 @@
 
-|SL.NO | MATERIALS | SPECIFICAATION | QUANTITY | PRICE PER QUANTITY | TOTAL | FIRM | LINK |
+|SL.NO | MATERIALS | SPECIFICATION | QUANTITY | PRICE PER QUANTITY | TOTAL | FIRM | LINK |
 |:----:|:--------:|:--------------:|:--------:|:------------------:|:-----:|:----:|:----:|
 | 1 | Motor |    |    |    |   |   |    |   |
 | 2 |Arduino |   |   |    |    |  |    |   |

@@ -10,7 +10,7 @@ In order to create a working model ,it is very important to understand the needs
  | 1 | size of machine | 14in * 12in | constraint |
  | 2 | sense of drawing specific  pattern | yes | function | 
  | 3 | easy to use | yes | objective | 
- | 4 | cost of machine | <Rs2500/- | constraint |
+ | 4 | cost of machine | <Rs4000/- | constraint |
  | 5 | should the machine indicate the end process | yes | function | 
  | 6 | how many pattern it should be able to draw | 3-4 | constraint |
  | 7 | machine should be automatic or semi automatic | semi automatic | objective |
@@ -24,7 +24,7 @@ In order to create a working model ,it is very important to understand the needs
    | S.NO | QUESTIONS       | ANSWERS | CATEGORY | 
    |:----:|:---------------:|:-------:|:--------:|
    | 1    | Size of machine | 14in * 12in | constraint |
-   | 2 | cost of machine | Rs <2500/-  | constraint |
+   | 2 | cost of machine | Rs <4000/-  | constraint |
  | 3 | how many pattern it should be able to draw | 3-4 | constraint |
  | 4 | size of pattern | 6 in * 6 in |  constraint |
    
@@ -32,7 +32,7 @@ In order to create a working model ,it is very important to understand the needs
  ###    1.2 PROBLEM DEFINITION VERSION 1 
 
  The size of the machine should be 14in * 12in. The weight of machine should be around 4-5 kg .   
-     Machine should be able to draw 3-4 patterns of 6in*6in . The machine cost should not exceed 2500/-. 
+     Machine should be able to draw 3-4 patterns of 6in*6in . The machine cost should not exceed 4000/-. 
         
 
 
@@ -72,7 +72,7 @@ Machine must be able to draw specific patterns and bot should works as the speci
 ###  4.  PROBLEM DEINITION FINAL VERSION 
 
 The size of the machine should be 14in * 12in. The weight of machine should be around 4-5kg  approx  .  
-     Machine should be able to draw 3-4 patterns of 6in*6in  . The machine cost should not exceed <2500/-. 
+     Machine should be able to draw 3-4 patterns of 6in*6in  . The machine cost should not exceed <4000/-. 
          Machine should ink to draw the patterns .
     Machine should be semi automatic , portable 
 and most important machine should be handy in nature . 

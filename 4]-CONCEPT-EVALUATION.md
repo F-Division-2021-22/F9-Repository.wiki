@@ -35,9 +35,9 @@
 | Installation | 4 | + | + | Datum | + | + |
 | Space | 3 | ++ | + | Datum | + | + |
 | Aesthetic | 5 | + | ++ | Datum | + | ++ |
-| +Score |  | 29 | 42 |  | 20 | 27 |
-| -Score |  | 7 | 3 |  | 15 | 9 |
-| score |  | 22 | 39 | 0 | 5 | 18 |
+| +Score |  | 24 | 35 |  | 16 | 26 |
+| -Score |  | 8 | 7 |  | 17 | 14 |
+| score |  | 16 | 28 | 0 | -1 | 12 |
 
 
 

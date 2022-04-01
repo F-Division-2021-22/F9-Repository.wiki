@@ -43,7 +43,7 @@
 
 ### **SELECTED DESIGN**
 
-![de](https://user-images.githubusercontent.com/97151923/152002582-0f39dc6a-143c-44a3-beff-d7ba32ff1979.png) ![WhatsApp Image 2022-02-02 at 11 52 16 AM (1)](https://user-images.githubusercontent.com/97151820/152104732-98b8f269-3aeb-4fbd-8a7e-690642197b60.jpeg)
+![de](https://user-images.githubusercontent.com/97151923/152002582-0f39dc6a-143c-44a3-beff-d7ba32ff1979.png)  
 
 https://youtu.be/xp7MkqE4xIw?t=197
 

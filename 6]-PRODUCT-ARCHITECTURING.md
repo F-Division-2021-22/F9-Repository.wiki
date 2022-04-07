@@ -19,5 +19,4 @@
 | 9 | Jumper | male to female & male to male| 1set each | 60/- | 60/-| 120/- |
 # CARD SHEET MODEL 
 ![WhatsApp Image 2022-03-30 at 12 41 28 PM](https://user-images.githubusercontent.com/97151923/160773396-6d5ae5ee-500d-4221-9983-45fadf3752b9.jpeg)
-# 3D MODEL 
-[PROJECT MODEL.zip](https://github.com/F-Division-2021-22/F9-Repository/files/8377855/PROJECT.MODEL.zip)
+
